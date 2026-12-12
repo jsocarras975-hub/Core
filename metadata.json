@@ -1,0 +1,6 @@
+{
+  "name": "CorePulse",
+  "description": "Live dark telemetry cockpit, deep hardware inspector, interactive test lab, benchmarking vault, and AI device health advisor for Android.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

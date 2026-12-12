@@ -1,0 +1,50 @@
+<resources>
+    <string name="app_name">CorePulse</string>
+
+    <!-- Navigation -->
+    <string name="nav_cockpit">Cockpit</string>
+    <string name="nav_inspect">Inspect</string>
+    <string name="nav_lab">Lab</string>
+    <string name="nav_ai">AI</string>
+    <string name="nav_vault">Vault</string>
+
+    <!-- Cockpit -->
+    <string name="cockpit_subtitle">LIVE HARDWARE TELEMETRY</string>
+    <string name="health_score_label">SYSTEM HEALTH</string>
+    <string name="action_run_ai_audit">AI Audit</string>
+    <string name="action_capture_snapshot">Snapshot</string>
+    <string name="action_battery_details">Battery Health</string>
+    <string name="snapshot_saved_toast">Telemetry snapshot saved to Vault</string>
+    <string name="copied_to_clipboard">Copied to clipboard</string>
+
+    <!-- Battery Health -->
+    <string name="battery_screen_title">Battery Health</string>
+    <string name="battery_alert_active">TEMPERATURE ALERT ACTIVE</string>
+    <string name="battery_alert_nominal">THERMAL ENVELOPE NOMINAL</string>
+    <string name="battery_alert_threshold_label">Temperature Alert Threshold</string>
+
+    <!-- Inspect -->
+    <string name="inspect_search_hint">Search specs, lenses, codecs...</string>
+
+    <!-- Lab & Benchmark -->
+    <string name="lab_title">Hardware Lab</string>
+    <string name="benchmark_run_button">Run CPU &amp; Memory Benchmark</string>
+    <string name="benchmark_running">Running Diagnostics...</string>
+    <string name="benchmark_comparison_title">Comparison vs. Popular Devices</string>
+    <string name="test_pass">Pass</string>
+    <string name="test_flag_issue">Flag Issue</string>
+
+    <!-- AI Pulse -->
+    <string name="ai_title">AI Device Health</string>
+    <string name="ai_generate_audit">Run AI Health Audit</string>
+    <string name="ai_regenerate_audit">Refresh Audit</string>
+    <string name="ai_ask_placeholder">Ask about battery, thermals, gaming...</string>
+
+    <!-- Vault -->
+    <string name="vault_title">Diagnostics Vault</string>
+    <string name="vault_empty_title">No Snapshots Yet</string>
+    <string name="vault_empty_desc">Capture a live telemetry snapshot from the Cockpit or run a CPU &amp; Memory benchmark in the Lab to start tracking device history.</string>
+    <string name="export_markdown">Share Markdown</string>
+    <string name="export_json">Share JSON</string>
+    <string name="export_save_file">Save File</string>
+</resources>
